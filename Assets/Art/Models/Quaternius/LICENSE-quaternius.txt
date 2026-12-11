@@ -1,0 +1,11 @@
+QUATERNIUS — LICENSE NOTE
+===========================
+Date: 2026-12-04
+Source: Quaternius "Ultimate Animated Character Pack" (Nov 2019),
+Quaternius Ultimate Animated Character Pack se liya gaya (CC0).
+Pack site: https://quaternius.com
+License: CC0 1.0 — Quaternius ke tamam asset packs CC0 hain
+(commercial use allowed, attribution not required).
+Note: Is pack ke zip ke andar koi alag LICENSE.txt file nahi thi;
+license Quaternius ki site policy se likha gaya hai.
+Credit (optional): "Characters by Quaternius, CC0"

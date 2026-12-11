@@ -1,0 +1,32 @@
+Pet Hotel & Grooming — CREDITS
+================================
+Is zip mein SIRF free / openly licensed cheezein hain. Koi copyrighted,
+paid, ya trademarked asset NAHI hai. Kisi aur game ka naam, logo, character,
+music ya screenshot copy NAHI kiya gaya.
+
+| Asset | Creator / Author | Source URL | License |
+|---|---|---|---|
+| Cube Pets 2.0 (dog, cat, bunny, parrot, panda, fox, penguin + 17 more animals), Nature Kit, Furniture Kit, Car Kit, City Kit (Roads), City Kit (Suburban) | Kenney | https://kenney.nl/assets | CC0 1.0 |
+| Interface Sounds, UI Audio, Music Jingles, Impact Sounds, Casino Audio | Kenney | https://kenney.nl/assets | CC0 1.0 |
+| Ultimate Animated Character Pack | Quaternius | https://quaternius.com | CC0 1.0 |
+| Fonts: Baloo 2, Fredoka, Poppins, Noto Sans Devanagari | Google Fonts contributors | https://fonts.google.com | SIL OFL 1.0 / 1.1 |
+| App icon, HUD icons (paw, bone, bowl, heart, brush, ball), title background — PIL se is game ke liye banaye gaye | Is game ke liye banaye gaye | — | Khud ka kaam, koi attribution nahi chahiye |
+| Kennel, bath tub, grooming table, food bowls, pet beds, play yard, reception desk, paw sign — sab code-built primitives | Is game ke liye banaye gaye | — | Khud ka kaam |
+| Google Mobile Ads SDK v11.7.0 (.unitypackage, Docs/AdMob_SDK/) | Google | https://developers.google.com/admob/unity | Google SDK license (free, redistributable) |
+
+License files zip ke andar maujood hain:
+- Assets/Art/Models/Kenney_*/License.txt (CC0)
+- Assets/Art/Models/Quaternius/LICENSE-quaternius.txt (CC0)
+- Assets/Art/Audio/LICENSE-kenney.txt (CC0)
+- Fonts OFL license Google Fonts par maujood hai.
+
+IS ZIP MEIN JO CHEEZEIN NAHI HAIN:
+- Mixamo animations — characters procedural bob se chalte hain (Rickshaw jaisa).
+- Background music — koi music loop nahi hai; Kenney jingles sirf ~1 second ke stingers hain.
+- Poly Pizza / polyfork.dev ke GLB models — ye CC-BY the, is liye use nahi hue; unki jagah code-built primitives use hue hain (kennel, bath tub, grooming table, food bowls, pet beds, play yard, reception desk, paw sign sab code se bane hain).
+- vinish.dev / SoundBible / ASMR Loops ke sound effects aur Alex Morgan ki music — inki jagah Kenney CC0 sounds use hue hain.
+- Kisi aur game (jaise Suzy's Food Restaurant Game) ka naam, art ya asset — woh sirf style reference tha (clean bright look), uska kuch bhi copy NAHI kiya gaya.
+- Koi brand / trademark (pet brand, hotel chain) — sab generic hain.
+
+Agar aap baad mein koi CC-BY asset add karna chahein to uska credit yahan
+aur game ke Settings > Credits screen mein dena zaroori hoga.

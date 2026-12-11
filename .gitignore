@@ -1,0 +1,83 @@
+# Unity .gitignore — Pet Hotel & Grooming
+# Unity project ke liye standard ignore list.
+# Ye files kabhi GitHub par commit mat karein — ye local / generated hain.
+
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Memory capture files
+/MemoryCaptures/
+
+# Asset store tools
+/[Aa]ssetStoreTools/
+
+# Unity cache and crash files
+*.stackdump
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity generated meta files for ignored folders are handled by Unity itself.
+# (Library/*.meta ko bhi ignore karein — ye auto-generate hote hain.)
+
+# Visual Studio / Rider / IDE files
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Build output — APK / AAB kabhi commit mat karein
+*.apk
+*.aab
+*.aab.meta
+*.obb
+
+# Keystore — SIGNING KEY, kabhi commit mat karein
+*.keystore
+*.jks
+*.keystore.meta
+
+# Gradle cache (Android build)
+.gradle/
+gradle-app.setting
+local.properties
+
+# User settings (Unity Editor local preferences)
+*.userprefs
+
+# Crash reports
+sysinfo.txt
+
+# Auto-generated Unity files
+*.unitypackage.meta
+
+# Logs
+*.log
